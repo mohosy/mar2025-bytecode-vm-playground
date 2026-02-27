@@ -13,3 +13,5 @@ A custom stack virtual machine implemented in vanilla JavaScript, with interacti
 
 ## Run
 Open `index.html` in a modern browser.
+
+Review burst seed PR (2026-02-27).
